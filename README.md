@@ -1,0 +1,2 @@
+# Construction Estimation first web build
+this was my first attempt at building a Construction Estimation Platform using HTML,CSS and Javascript before going to React. it include basic calculations that major correction for element like Beam,(column, beam and slab), blocks, and concrete. while not poliished. it reflect the early challenges i faced before fully rebuilding and improving the app using React. though before this web. it was first developed with javafx which i will share soon
