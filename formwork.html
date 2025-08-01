@@ -1,0 +1,104 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formwork Estimation</title>
+    <link rel="stylesheet" href="formworkstyle.css">
+</head>
+<body>
+    <main>
+
+
+<div class="formwork-container">
+    <h1>Blockwork Estimation</h1>
+    <!-- Toggle Section -->
+    <div class="toggle-container">
+        <input type="radio" id="columnFormwork" name="formworkToggle" value="column" checked />
+        <label for="columnFormwork">Column Formwork</label>
+
+        <input type="radio" id="beamFormwork" name="formworkToggle" value="beam" />
+        <label for="beamFormwork">Beam Formwork</label>
+
+        <input type="radio" id="slabFormwork" name="formworkToggle" value="slab" />
+        <label for="slabFormwork">Slab Formwork</label>
+    </div>
+
+    <!-- Forms -->
+    <div id="columnForm" >
+        <h2>Column Formwork</h2>
+        <form>
+            <label for="columnHeight">Height of Column (m):</label>
+            <input type="number" id="columnHeight" name="columnHeight" required />
+
+            <label for="columnWidth">Width of Column (m):</label>
+            <input type="number" id="columnWidth" name="columnWidth" required />
+
+            <label for="columnBreadth">Breadth of Column (m):</label>
+            <input type="number" id="columnBreadth" name="columnBreadth" required />
+
+            <button type="button" onclick="calculateColumnFormwork()">Submit</button>
+        </form>
+        <p>Total number of 1 x 12 (0.25 x 3.2) Plank is: <span id="columnResult"></span></p>
+    </div>
+
+    <div id="beamForm" class="form-content" style="display: none;">
+        <h2>Beam Formwork</h2>
+        <form>
+            <label for="beamWidth">Width/Length of Beam (m):</label>
+            <input type="number" id="beamWidth" name="beamWidth" required />
+
+            <label for="beamBreadth">Breadth of Beam (m):</label>
+            <input type="number" id="beamBreadth" name="beamBreadth" required />
+
+            <label for="beamHeight">Height of Beam (m):</label>
+            <input type="number" id="beamHeight" name="beamHeight" required />
+
+
+
+            <button type="button" onclick="calculateBeamFormwork()">Submit</button>
+        </form>
+        <p>Total number of 1 x 12 (0.25 x 3.2) Plank is: <span id="beamResult"></span></p>
+    </div>
+
+    <div id="slabForm" class="form-content" style="display: none;">
+        <h2>Slab Formwork</h2>
+        <form>
+            <label for="slabLength">Length of Slab (m):</label>
+            <input type="number" id="slabLength" name="slabLength" required />
+
+            <label for="slabBreadth">Breadth of Slab (m):</label>
+            <input type="number" id="slabBreadth" name="slabBreadth" required />
+
+            <label for="slabHeight">Height of Building to the Slab (m):</label>
+            <input type="number" id="slabHeight" name="slabHeight" required />
+
+            <label for="materialType">Select Material:</label>
+            <select id="materialType" name="materialType" required>
+                <option value="plank">1 x 12 Plank</option>
+                <option value="gypsum">Gypsum Board</option>
+            </select>
+
+            <button type="button" onclick="calculateSlabFormwork()">Submit</button>
+        </form>
+        <div id="plankResults" style="display: none;">
+            <p>Total number of 1 x 12 Plank is: <span id="plankCount"></span></p>
+            <p>Total number of 2 x 3 Plank is: <span id="plank23Count"></span></p>
+            <p>Total number of Bamboo is: <span id="plankBambooCount"></span></p>
+        </div>
+        <div id="gypsumResults" style="display: none;">
+            <p>Total number of Gypsum Board is: <span id="gypsumCount"></span></p>
+            <p>Total number of 2 x 3 Plank is: <span id="gypsum23Count"></span></p>
+            <p>Total number of Bamboo is: <span id="gypsumBambooCount"></span></p>
+        </div>
+    </div>
+</div>
+</main>
+<footer>
+    <p>Design by CyberConstruct Multipurpose Company</p>
+</footer>
+    <script src="formworkScripts.js"></script>
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Steel Estimation</title>
+    <link rel="stylesheet" href="steelStyles.css">
+</head>
+<body>
+    <main>
+
+        <!-- Container for Estimation Form -->
+        <div class="estimation-container">
+
+            <!-- Fieldset for Steel Estimation -->
+            <fieldset>
+                <legend>Steel Estimation</legend>
+
+                <!-- Toggle Buttons: Beam, Slab, Column -->
+                <div>
+                    <label>
+                        <input type="radio" name="steelType" value="beam" checked>
+                        Beam
+                    </label>
+                    <label>
+                        <input type="radio" name="steelType" value="slab">
+                        Slab
+                    </label>
+                    <label>
+                        <input type="radio" name="steelType" value="column">
+                        Column
+                    </label>
+                </div>
+
+                <!-- Beam Form -->
+                <div id="beamForm" class="form-content">
+                    <!-- Inputs for Beam Estimation -->
+                    <label for="beamLength">Length (m):</label>
+                    <input type="text" id="beamLength" placeholder="Enter length in meters">
+
+                    <label for="beamBreadth">Number of Steel:</label>
+                    <input type="text" id="beamBreadth" placeholder="Enter number of steel pieces">
+
+                    <label for="beamThickness">Number of Steel:</label>
+                    <input type="text" id="beamThickness" placeholder="Enter number of steel pieces">
+
+                    <!-- Dropdown for Steel Type -->
+                    <label for="beamSteelType">Steel Type:</label>
+                    <select id="beamSteelType">
+                        <option value="6mm">6mm</option>
+                        <option value="8mm">8mm</option>
+                        <option value="12mm">12mm</option>
+                        <option value="16mm">16mm</option>
+                        <option value="20mm">20mm</option>
+                    </select>
+
+                    <!-- Dropdown for Reinforcement Type -->
+                    <label for="beamReinforcement">Reinforcement Type:</label>
+                    <select id="beamReinforcement">
+                        <option value="single">Single Reinforcement</option>
+                        <option value="double">Double Reinforcement</option>
+                    </select>
+
+                    <!-- Calculate Button -->
+                    <button type="button" onclick="calculateBeam()">Calculate</button>
+
+                    <!-- Answer Labels for Beam -->
+                        <div class="answer-labels">
+                            <label>Total Length of Steel (12m pieces):</label>
+                            <label>Total Pieces of Links to Cut:</label>
+                            <label>Total Length of Steel (12m pieces):</label>
+                        <span id="beamResult"></span>
+                    </div>
+                </div>
+
+                <!-- Slab Form -->
+                <div id="slabForm" style="display: none;">
+                    <!-- Inputs for Slab Estimation -->
+                    <label for="slabLength">Length (m):</label>
+                    <input type="text" id="slabLength" placeholder="Enter length in meters">
+
+                    <label for="slabBreadth">Breadth (m):</label>
+                    <input type="text" id="slabBreadth" placeholder="Enter breadth in meters">
+
+                    <label for="reinforcementType">Steel Type:</label>
+                    <select id="reinforcementType">
+                        <option value="single">Single Reinforcement Slab</option>
+                        <option value="double">Double Reinforcement Slab</option>
+                        
+                    </select>
+
+                    <!-- Dropdown for Steel Type -->
+                    <label for="slabSteelType">Steel Type:</label>
+                    <select id="slabSteelType">
+                        <option value="6mm">6mm</option>
+                        <option value="8mm">8mm</option>
+                        <option value="12mm">12mm</option>
+                        <option value="16mm">16mm</option>
+                        <option value="20mm">20mm</option>
+                    </select>
+
+                    <!-- Calculate Button -->
+                    <button type="button" onclick="calculateSlab()">Calculate</button>
+
+                    <!-- Answer Labels for Slab -->
+                    <div class="answer-labels">
+                        <label>Total Length of Steel (12m pieces):</label>
+                        <label>Total Steel Weight (in tonnes):</label>
+                        <span id="slabResult"></span>
+                    </div>
+                </div>
+
+                <!-- Column Form -->
+                <div id="columnForm" style="display: none;">
+                    <!-- Inputs for Column Estimation -->
+                    <label for="columnHeight">Height (m):</label>
+                    <input type="text" id="columnHeight" placeholder="Enter Height in meters" required>
+
+                    <label for="columnLength">Length:</label>
+                    <input type="text" id="columnLength" placeholder="Enter Length in meters" required>
+
+                    <label for="columnBreadth"> Breadth (m):</label>
+                    <input type="text" id="columnBreadth" placeholder="Enter Breadth in meters" required>
+                <div id="info" style="display: none;">
+                 
+                </div>
+                    <!-- Dropdown for Steel Type -->
+                    <label for="columnSteelType">Steel Type:</label>
+                    <select id="columnSteelType">
+                        <option value="6mm">6mm</option>
+                        <option value="8mm">8mm</option>
+                        <option value="12mm">12mm</option>
+                        <option value="16mm">16mm</option>
+                        <option value="20mm">20mm</option>
+                    </select>
+
+                    <!-- Calculate Button -->
+                    <button type="button" onclick="calculateColumn()">Calculate</button>
+
+                    <!-- Answer Labels for Column -->
+                        <div class="answer-labels">
+                            <label>Total Length of Steel (12m pieces):</label>
+                            <label>Total Pieces of Links to Cut:</label>
+                            <label>Total Length of Steel (12m pieces):</label>
+                        <span id="columnResult"></span>
+                    </div>
+                </div>
+
+            </fieldset>
+        </div>
+    </main>
+        <!-- Footer with Designer Information -->
+        <footer>
+            <p>Design by CyberConstruct Multipurpose Company</p>
+        </footer>
+
+    
+
+    <script src="steelScript.js"></script>
+</body>
+</html>

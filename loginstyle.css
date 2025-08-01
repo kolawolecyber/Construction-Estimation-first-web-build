@@ -1,0 +1,24 @@
+@charset "ISO-8859-1";
+body
+{
+	background:blue;
+}
+input
+{
+	margin:20px;
+}
+fieldset
+{
+	width:200px;
+margin-left:40%;	
+}
+#button
+{
+	background:red;
+	color:white;
+}
+h1
+{
+	color:white;
+	margin-left:45%;
+}

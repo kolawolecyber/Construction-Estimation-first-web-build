@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>SIGN UP</title>
+<link rel="stylesheet" type="text/css" href="signupstyle.css">
+</head>
+<body>
+<center>
+<div class="container">
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             
+<fieldset class="field">
+<legend><H3>Member Signup Form</H3></legend>
+<table>
+<tr>
+<th> <h2>Sign Up</h2> </th>
+</tr>
+
+
+<form action=".java" enctype="multipart/form-data" method="post"> 
+<tr>
+<td><label id="first">FirstName:<input type="text" placeholder="Enter your firstname" name="first"></label></td>
+ <td><label id="last"> LastName:<input type="text" placeholder="Enter your LastName" namer="last" ></label></br></td>
+
+ </tr>
+ 
+ 
+  <tr>
+  <td><label id="middle">MiddleName:<input type="text" placeholder="Enter your MiddleName" name="middle"></label><br></td>
+<td> <label id="phone">PhoneNumber:<input type="tel" placeholder="Input PhoneNumber"  required></label> </td>
+
+</tr>
+
+<tr>
+<td> <label id="email">Email:<input type="email" placeholder="Input email" required  name="email"></label></br></td>
+ <td>
+<select name="country" size="" id="country">
+<option value="">Select your country </option>
+<option value="nig">Nigeria </option>
+<option value="CAN">Canada </option>
+<option value="usa">United State America </option>
+<option value="brazil">Brazil </option>
+<option value="dubai">Dubai </option>
+<option value="china">China</option>
+<option value="uk">United Kingdom</option>
+</select>
+</br>
+</td>
+</tr>
+
+<tr>
+
+<th><h3>Gender: </h3></th>
+</tr>
+<tr>
+<td>
+<label for="male">Male <input type="radio" name="gender" id="male"></label></td>
+<td> <label for="female">Female <input type="radio"name="gender" id="female"> </label></td>
+</tr>
+
+<tr>
+<td><label id="password">Password: <input type="password" placeholder="password" name="pass"></label> </td>
+<td> <label id="confpass"> Confirm Password: <input type="password"placeholder=" confirm password" name="pass"></label></td>
+</tr>
+</table>
+
+ <input type="submit" value="Sign Up" class="submit">
+
+</form>
+
+
+<label id="login"> Already a Member? <a href="login.jsp" rel="login" Alt="Login">Login</a></label></br>
+</fieldset>
+</center>
+</body>
+</html>

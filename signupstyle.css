@@ -1,0 +1,63 @@
+@charset "ISO-8859-1";
+.container
+{
+	background:white;
+	margin:0 auto;
+	padding :20px;
+	width:400px
+}
+
+form
+{
+	display: flex;
+	flex-direction: column;
+}
+legend
+{
+	color:white;
+	text-color:red;
+	border: 1px solid green;
+	background:blue;
+}
+.field
+{
+margin-left:100px;
+width:50%;
+	border:5px double blue;
+}
+h1
+{
+	margin-left: 50%;
+}
+input [type="text"]:focus{
+
+	background:blue;
+	opacity:0.9;
+	text-color:white
+}
+input [type="email"], input[type="tel"],input[ type="password"]:focus{
+
+	background:green;
+	opacity:0.9;
+	text-color:white
+}
+
+label
+{
+	margin:20px;
+	margin-left:5%;
+}
+input
+{
+	margin:10px;
+}
+select
+{
+	margin-left:360px;
+}
+.submit
+{
+	background:blue;
+	color:white;
+	font:20px bold;
+}

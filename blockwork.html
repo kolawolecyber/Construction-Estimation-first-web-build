@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blockwork Estimation</title>
+    <link rel="stylesheet" href="blockworkStyles.css">
+</head>
+<body>
+    <main>
+    <div class="blockwork-container">
+        <h1>Blockwork Estimation</h1>
+
+        <!-- Toggle for Blockwork Options -->
+        <fieldset>
+            <legend>Select Blockwork Type</legend>
+            <div class="toggle-container">
+                        <input type="radio" id="blockCentreLine" name="blockType" value="centreLine" checked>
+            <label for="blockCentreLine">Blockwork Using Centre Line Girth</label>
+
+            <input type="radio" id="blockSquareMetre" name="blockType" value="squareMetre">
+            <label for="blockSquareMetre">Blockwork Using Square Metre</label>
+        </fieldset>
+   
+        <!-- Blockwork Using Centre Line Girth -->
+        <div class="form-content" id="centreLineForm">
+            <fieldset>
+                <form>
+                <legend>Blockwork Using Centre Line Girth</legend>
+                <label for="totalGirth">Total Centre Line Girth (m):</label>
+                <input class="inputs" type="number" id="totalGirth" placeholder="Enter total girth">
+
+                <label for="blockHeight">Height of the Block (m):</label>
+                <input class="inputs" type="number" id="blockHeight" placeholder="Enter Building Height">
+
+                <!-- Dropdown for Windows -->
+                <label for="windowDDT">DDT for Windows:</label>
+                <select id="windowDDT">
+                    <option value="" disabled selected>Select window size</option>
+                    <option value="0.6x0.6">0.6 x 0.6</option>
+                    <option value="1.2x1.2">1.2 x 1.2</option>
+                    <option value="1.8x1.8">1.8 x 1.8</option>
+                    <option value="2.1x2.1">2.1 x 2.1</option>
+                    <option value="others">Others</option>
+                </select>
+
+                <div id="windowDynamicContainer"></div> <!-- Dynamic Window DDT Inputs -->
+
+                <!-- Dropdown for Doors -->
+                <label for="doorDDT">DDT for Doors/Openings:</label>
+                <select id="doorDDT">
+                    <option value="" disabled selected>Select door size</option>
+                    <option value="0.7x2.1">0.7 x 2.1</option>
+                    <option value="0.9x2.1">0.9 x 2.1</option>
+                    <option value="1.2x2.1">1.2 x 2.1</option>
+                    <option value="1.5x2.1">1.5 x 2.1</option>
+                    <option value="1.8x2.1">1.8 x 2.1</option>
+                    <option value="others">Others</option>
+                </select>
+
+                <div id="doorDynamicContainer"></div> <!-- Dynamic Door DDT Inputs -->
+
+                <button type="button" id="calculateCentrelineBlock">Submit</button>
+            </form>
+
+            <div id="resultContainer"></div>
+            </fieldset>
+        </div>
+
+
+
+        <!-- Blockwork Using Square Metre -->
+        <div style="display: none;" id="squareMetreForm">
+            <fieldset>
+                <form>
+                <legend>Blockwork Using Square Metre</legend>
+                <label for="blockLength">Length (m):</label>
+                <input class="inputs" type="number" id="blockLength" placeholder="Enter length">
+
+                <label for="blockBreadth">Breadth (m):</label>
+                <input class="inputs" type="number" id="blockBreadth" placeholder="Enter breadth">
+
+                <label for="blockHeightSquare">Height (m):</label>
+                <input class="inputs" type="number" id="blockHeightSquare" placeholder="Enter height">
+
+                <!-- Dropdown for Windows -->
+                <label for="windowDDTSquare">DDT for Windows:</label>
+                <select id="windowDDTSquare">
+                    <option value="" disabled selected>Select window size</option>
+                    <option value="0.6x0.6">0.6 x 0.6</option>
+                    <option value="1.2x1.2">1.2 x 1.2</option>
+                    <option value="1.8x1.8">1.8 x 1.8</option>
+                    <option value="2.1x2.1">2.1 x 2.1</option>
+                    <option value="others">Others</option>
+                </select>
+
+                <div id="windowDynamicContainer"></div> <!-- Dynamic Window DDT Inputs -->
+
+                <!-- Dropdown for Doors -->
+                <label for="doorDDTSquare">DDT for Doors/Openings:</label>
+                <select id="doorDDTSquare">
+                    <option value="" disabled selected>Select door size</option>
+                    <option value="0.7x2.1">0.7 x 2.1</option>
+                    <option value="0.9x2.1">0.9 x 2.1</option>
+                    <option value="1.2x2.1">1.2 x 2.1</option>
+                    <option value="1.5x2.1">1.5 x 2.1</option>
+                    <option value="1.8x2.1">1.8 x 2.1</option>
+                    <option value="others">Others</option>
+                </select>
+
+                <div id="doorDynamicContainer"></div> <!-- Dynamic Door DDT Inputs -->
+
+                <button type="button" id="calculateSquareBlock">Submit</button>
+            </form>
+
+            <div id="resultContainer"></div> <!-- Dynamic Result Display DDT Inputs -->
+            </fieldset>
+        </div>
+    </div>
+</div>
+</main>
+<footer>
+    <p>Design by CyberConstruct Multipurpose Company</p>
+</footer>
+    <script src="blockworkScripts.js"></script>
+</body>
+</html>

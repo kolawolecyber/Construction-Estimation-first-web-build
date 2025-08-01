@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../my-app-work"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "cyberconstruct"
+	}
+}

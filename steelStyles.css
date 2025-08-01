@@ -1,0 +1,122 @@
+/* General Container Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: url('concretemix.jpeg') no-repeat center center fixed;
+    background-size: cover;
+    color: #333;
+    background-position: center;
+}
+.estimation-container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+}
+
+/* Fieldset Styling */
+fieldset {
+    border: 2px solid #007bff;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    background: #f9f9f9;
+}
+
+legend {
+    font-size: 1.2em;
+    color: #007bff;
+    padding: 0 10px;
+    font-weight: bold;
+}
+
+/* Labels and Inputs */
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input,
+select,
+button {
+    width: 100%;
+    margin-top: 5px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1em;
+}
+
+button {
+    background: #007bff;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+/* Result Display */
+p {
+    font-size: 1em;
+    font-weight: bold;
+    margin-top: 10px;
+    color: #333;
+}
+
+/* Footer (Designer Info) */
+footer {
+    text-align: center;
+    margin-top: 20px;
+}
+
+footer p {
+    font-size: 1em;
+    color: #007bff;
+}
+
+/* Styling for the Radio Buttons (Toggles) in One Line */
+input[type="radio"] {
+    margin-right: 10px;
+}
+
+/* Inline Label Styling for Radio Buttons */
+label {
+    display: inline-block;
+    margin-right: 20px; /* Space between the radio buttons and text */
+    font-size: 1em;
+}
+
+/* Flexbox layout for radio buttons in one line */
+input[type="radio"] + label {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+
+/* Answer labels for each toggle (Beam, Slab, Column) */
+.answer-labels {
+    margin-top: 20px;
+}
+
+.answer-labels label {
+    display: block;
+    font-size: 1em;
+    font-weight: normal;
+    margin-bottom: 5px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 1.5em;
+    margin-bottom: 20px;
+}
+
